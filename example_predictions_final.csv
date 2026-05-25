@@ -1,0 +1,18 @@
+block_number,predicted_next_gas,predicted_congestion,actual_next_gas,actual_congestion,recommendation
+9860,504.05942,HIGH,504.94130541264616,HIGH,"🔴 High congestion coming!
+   ➤ Fast: 604.9 gwei (confirm in next block)
+   ➤ If you wait 5–10 minutes, gas can drop to ~428.5 gwei."
+8353,497.44418,LOW,496.86942135103743,LOW,"🟢 Low congestion – gas is cheap.
+   ➤ Even a medium fee (447.7 gwei) will get confirmed quickly."
+9333,497.5168,LOW,497.864823249213,LOW,"🟢 Low congestion – gas is cheap.
+   ➤ Even a medium fee (447.8 gwei) will get confirmed quickly."
+8905,492.08032,LOW,492.6551801250904,LOW,"🟢 Low congestion – gas is cheap.
+   ➤ Even a medium fee (442.9 gwei) will get confirmed quickly."
+9289,488.46088,LOW,488.0478620682048,LOW,"🟢 Low congestion – gas is cheap.
+   ➤ Even a medium fee (439.6 gwei) will get confirmed quickly."
+9273,497.24698,LOW,497.9508089518481,LOW,"🟢 Low congestion – gas is cheap.
+   ➤ Even a medium fee (447.5 gwei) will get confirmed quickly."
+8938,498.12015,LOW,500.01325068133474,LOW,"🟢 Low congestion – gas is cheap.
+   ➤ Even a medium fee (448.3 gwei) will get confirmed quickly."
+9731,468.07684,LOW,467.9821860801281,LOW,"🟢 Low congestion – gas is cheap.
+   ➤ Even a medium fee (421.3 gwei) will get confirmed quickly."
